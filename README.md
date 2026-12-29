@@ -1,53 +1,125 @@
+```html
 <div align="center">
 
-<a href="https://unixdavo.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=24&duration=2800&pause=1000&color=E60012&center=true&vCenter=true&width=600&lines=unixdavo%40thinkpad%3A~%24+whoami;Linux+Enthusiast+%26+ThinkPad+Collector;Void+Linux+%7C+Sway+WM+%7C+Hardware;Check+out+my+ThinkPad+Archive+%E2%86%93" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=22&duration=3000&pause=1200&color=E60012&center=true&vCenter=true&width=650&lines=unixdavo%40github%3A~%24+whoami;Linux+Enthusiast.;ThinkPad+Collector.;Hardware+Restoration+%26+Unix+Systems." />
 
-**Average Linux User · ThinkPad Collector · Hardware Tinkerer**
+<br>
 
-[Live Website](https://unixdavo.github.io/) · [TikTok (@unixdavo)](https://www.tiktok.com/@unixdavo)
+**UNIXDAVO**
+<br>
+`LINUX ENTHUSIAST` / `THINKPAD COLLECTOR` / `HARDWARE TINKERER`
 
-![Profile Views](https://komarev.com/ghpvc/?username=unixdavo&label=VIEWS&color=E60012&style=flat-square)
+<br><br>
+
+[ WEBSITE ](https://unixdavo.github.io/) &nbsp;·&nbsp;
+[ TIKTOK ](https://www.tiktok.com/@unixdavo) &nbsp;·&nbsp;
+[ ARCHIVE ](https://unixdavo.github.io/)
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=unixdavo&label=PROFILE+VISITS&color=E60012&style=flat-square" />
 
 </div>
 
 ---
 
-### Projects
+### `01` / ABOUT
 
-#### [ThinkPad Archive](https://unixdavo.github.io/)
-Personal static web archive documenting my ThinkPad collection and setups.
-* Built from scratch with pure HTML, CSS, and JavaScript — no frameworks or trackers.
-* Styled with the **IBM Plex** font family and ThinkPad TrackPoint accents.
-* Original hardware photography hosted on GitHub Pages.
+```bash
+$ cat about.txt
 
-[Live site](https://unixdavo.github.io/) · [Source code](https://github.com/unixdavo/unixdavo.github.io)
+Name       : unixdavo
+OS         : Void Linux
+WM         : Sway
+Editor     : VS Code / Terminal
+Interests  : ThinkPads, UNIX, Hardware
+Philosophy : Keep it simple. Keep it running.
+```
 
----
+I spend my time exploring Linux, collecting and restoring
+ThinkPads, experimenting with hardware and building
+minimalist web projects.
 
-### ThinkPad Fleet
-
-| Machine | Specs / Setup | Role | Status |
-| :--- | :--- | :--- | :--- |
-| **ThinkPad E16 Gen 2** | Main workstation | Daily Driver | 🟢 Active |
-| **ThinkPad X230i** | i3-3120M · 12GB RAM · Void Linux · Sway | Lab & Experiments | 🔴 Lab |
-| **ThinkPad X201** | Replacement motherboard on the way | Restoration | 🟡 Repair |
-
----
-
-### Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,bash,linux,git,github,vscode&theme=dark" alt="Tech Stack" />
-</p>
-
-`Void Linux (runit)` · `Sway WM` · `HTML5 / CSS3 / JS` · `Bash` · `Git` · `OpenCore`
+No unnecessary frameworks. No unnecessary complexity.
+Just hardware, software and a terminal.
 
 ---
 
-### Interests
+### `02` / PROJECTS
 
-Unix-like systems, tiling window managers, reviving classic ThinkPad hardware, and minimalist web development.
+**[ThinkPad Archive](https://unixdavo.github.io/)**
 
-[Void Linux](https://voidlinux.org/) · [Sway WM](https://swaywm.org/) · [ThinkWiki](https://www.thinkwiki.org/)
+A personal archive dedicated to ThinkPad hardware,
+configurations, restoration and everyday setups.
+
+- Built from scratch with HTML, CSS and JavaScript.
+- IBM Plex typography and classic ThinkPad aesthetics.
+- Original hardware photography.
+- Hosted on GitHub Pages.
+
+`HTML` `CSS` `JAVASCRIPT` `GITHUB PAGES`
+
+[ VIEW ARCHIVE →](https://unixdavo.github.io/)
+
+---
+
+### `03` / HARDWARE DATABASE
+
+| Machine | Configuration | Status |
+|:--|:--|:--|
+| **ThinkPad E16 Gen 2** | Main workstation | `ACTIVE` |
+| **ThinkPad X230i** | i3-3120M / 12GB / Void | `LAB` |
+| **ThinkPad X201** | Motherboard replacement | `REPAIR` |
+
+---
+
+### `04` / ENVIRONMENT
+
+```text
+OPERATING SYSTEMS
+└── Void Linux (runit)
+
+DESKTOP
+└── Sway / Wayland
+
+TOOLS
+├── Bash
+├── Git
+├── VS Code
+└── OpenCore
+
+LANGUAGES
+├── HTML
+├── CSS
+├── JavaScript
+└── Python
+```
+
+---
+
+### `05` / ELSEWHERE
+
+I also document my hardware, Linux setups and experiments
+outside GitHub.
+
+**TikTok — @unixdavo**
+
+11K+ likes · 108K+ video views
+
+[ FOLLOW THE JOURNEY →](https://www.tiktok.com/@unixdavo)
+
+---
+
+<div align="center">
+
+```text
+------------------------------------------
+        BUILT WITH LINUX IN MIND.
+        POWERED BY CURIOSITY.
+------------------------------------------
+```
+
+`unixdavo` © 2026
+
+</div>
+```
